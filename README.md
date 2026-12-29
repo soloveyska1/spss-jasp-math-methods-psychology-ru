@@ -49,3 +49,18 @@ python3 stat_criteria_selector.py
 
 ## Лицензия
 MIT
+
+
+> 🎯 **Интерактивный онлайн-подбор критерия SPSS/JASP (бесплатно):** https://akademsalon.ru/vybor-statisticheskogo-kriteriya-spss-jasp.html
+> 🧠 **Эмпирическая часть и психологическое исследование для ВКР:** https://akademsalon.ru/psihologicheskoe-issledovanie-dlya-vkr.html
+
+---
+
+## Серия открытых академических справочников 2027 (ГОСТ, ВКР, SPSS, ВАК)
+
+- 📄 [8 чистых шаблонов Word по ГОСТ 7.32–2017 (.docx и .zip)](https://soloveyska1.github.io/gost-7-32-word-templates-2027/) ([GitHub](https://github.com/soloveyska1/gost-7-32-word-templates-2027))
+- 📚 [Список литературы по ГОСТ Р 7.0.100–2018: 40+ примеров и конструктор](https://soloveyska1.github.io/spisok-literatury-gost-7-0-100-2018-ru/) ([GitHub](https://github.com/soloveyska1/spisok-literatury-gost-7-0-100-2018-ru))
+- 📊 [SPSS и JASP: подбор статистических критериев и матметоды для психологии/ВКР](https://soloveyska1.github.io/spss-jasp-math-methods-psychology-ru/) ([GitHub](https://github.com/soloveyska1/spss-jasp-math-methods-psychology-ru))
+- 🎓 [Научная статья ВАК/РИНЦ, подбор УДК и аспирантский реферат (IMRAD 2027)](https://soloveyska1.github.io/vak-rinc-article-structure-udk-2027/) ([GitHub](https://github.com/soloveyska1/vak-rinc-article-structure-udk-2027))
+- 🧭 [Оглавление, объект, предмет, цель, задачи и гипотеза курсовой/ВКР (2027)](https://soloveyska1.github.io/vkr-kursovaya-plan-methodology-gost-2027/) ([GitHub](https://github.com/soloveyska1/vkr-kursovaya-plan-methodology-gost-2027))
+- 🧰 [Все 25+ бесплатных инструментов для студентов на akademsalon.ru](https://akademsalon.ru/tools.html) · 🤖 [Бесплатная автопроверка `.docx` по ГОСТ в Telegram](https://t.me/academic_saloon_bot?start=gost_check)
