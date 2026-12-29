@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Матметоды в психологии и экономике (SPSS / JASP): матрица выбора критериев и таблицы по ГОСТ 2027</title>
+  <meta name="description" content="Шпаргалка выбора статистических критериев в SPSS и JASP (Манна–Уитни, Уилкоксон, Спирмен, Краскел–Уоллис, хи-квадрат) и 5 правил оформления таблиц по ГОСТ 7.32–2017.">
+  <link rel="canonical" href="https://akademsalon.ru/statisticheskiy-analiz-dannyh-spss-jasp.html">
+  <style>
+    :root { --paper:#f5f3ed; --ink:#181917; --muted:#5a5b55; --line:rgba(24,25,23,.14); --accent:#4c3399; }
+    @media (prefers-color-scheme:dark){ :root{ --paper:#161715; --ink:#f1efe9; --muted:#a7a69e; --line:rgba(241,239,233,.14); --accent:#c5b3ff; } }
+    *{box-sizing:border-box} body{margin:0;background:var(--paper);color:var(--ink);font:400 16px/1.62 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+    main{max-width:960px;margin:0 auto;padding:clamp(36px,6vw,72px) 20px 76px}
+    .eyebrow{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:0 0 12px}
+    h1{font-size:clamp(28px,4vw,42px);line-height:1.08;letter-spacing:-.03em;margin:0 0 16px;text-wrap:balance}
+    h1 em{font-family:Georgia,serif;font-weight:500}
+    .lead{max-width:64ch;color:var(--muted);margin:0 0 26px}
+    .actions{display:flex;flex-wrap:wrap;gap:14px 20px;align-items:center;padding:18px 0 32px;border-bottom:1px solid var(--line)}
+    .btn{display:inline-flex;align-items:center;min-height:46px;padding:0 22px;background:var(--ink);color:var(--paper);text-decoration:none;font-weight:600;border-radius:999px}
+    .quiet{color:var(--accent);text-decoration:none;font-weight:500} .quiet:hover{text-decoration:underline}
+    table{width:100%;border-collapse:collapse;margin:20px 0 36px;font-size:15px}
+    th,td{text-align:left;padding:13px 10px 13px 0;border-bottom:1px solid var(--line);vertical-align:top}
+    th{font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
+    footer{margin-top:48px;padding-top:20px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+  </style>
+</head>
+<body>
+  <main>
+    <p class="eyebrow">Открытый справочник · SPSS · JASP · R · ГОСТ 7.32–2017</p>
+    <h1>Выбор статистического критерия&nbsp;— <em>для&nbsp;ВКР, магистерской и&nbsp;статьи</em></h1>
+    <p class="lead">Краткая рабочая матрица математических методов для эмпирической главы по психологии, педагогике, социологии и экономике без громоздких формул и с правилами переноса таблиц в Word по ГОСТ.</p>
+    <div class="actions">
+      <a class="btn" href="https://akademsalon.ru/statisticheskiy-analiz-dannyh-spss-jasp.html">Подробный разбор и помощь с расчётами ↗</a>
+      <a class="quiet" href="https://akademsalon.ru/uslugi/64/">Калькулятор Valid Percent SPSS →</a>
+      <a class="quiet" href="https://akademsalon.ru/templates/">8 шаблонов Word по ГОСТ →</a>
+      <a class="quiet" href="https://t.me/academic_saloon_bot?start=gh_spss">Проверить .docx за 5 сек в Telegram →</a>
+    </div>
+    <table>
+      <thead><tr><th>Задача</th><th>Условие</th><th>Критерий</th></tr></thead>
+      <tbody>
+        <tr><td>2 независимые группы</td><td>Нормальное (Шапиро–Уилк p&nbsp;&gt;&nbsp;0,05)</td><td>t-критерий Стьюдента</td></tr>
+        <tr><td>2 независимые группы</td><td>Ненормальное / порядковая шкала</td><td>U-критерий Манна–Уитни</td></tr>
+        <tr><td>«До и после» (1 выборка)</td><td>Нормальное / Ненормальное</td><td>Парный t-Стьюдента / T-критерий Уилкоксона</td></tr>
+        <tr><td>3+ независимых групп</td><td>Нормальное / Ненормальное</td><td>One-Way ANOVA / H-критерий Краскела–Уоллиса</td></tr>
+        <tr><td>Связь двух шкал</td><td>Интервальная / Порядковая</td><td>Пирсон r / Ранговая корреляция Спирмена rs</td></tr>
+        <tr><td>Номинативные частоты</td><td>Таблицы сопряжённости</td><td>Хи-квадрат χ² / точный критерий Фишера</td></tr>
+      </tbody>
+    </table>
+    <footer>
+      Открытый проект <a class="quiet" href="https://akademsalon.ru/">Академического Салона</a> · <a class="quiet" href="https://github.com/soloveyska1/spss-jasp-math-methods-psychology-ru">GitHub (MIT)</a> · <a class="quiet" href="https://studkladovaya.ru/vkr">Гид по ВКР СПбГИПСР</a>
+    </footer>
+  </main>
+</body>
+</html>
